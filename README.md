@@ -33,7 +33,7 @@
     </td>
     <td width="62%" valign="top">
 
-I'm a **Software Engineering student** in Kigali, driven by the challenge of **bridging the gap between hardware and software**. Right now I'm in **full lock-in mode 🔒**: sharpening my fundamentals, building every day, and turning what I learn into real, shipped projects.
+I'm a **Software Engineering student** in Kigali, driven by the challenge of **bridging the gap between hardware and software**. Right now I'm sharpening my fundamentals, building every day, and turning what I learn into real, shipped projects.
 
 ```javascript
 const sam = {
