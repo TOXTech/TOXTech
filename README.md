@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sam%20Blessing%20IRUMVA&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=16&descAlignY=58" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sam%20Blessing%20IRUMVA&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer&descSize=16&descAlignY=58" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Kigali,_Rwanda-1a1b27?style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y%2BmAAAAYFBMVEUAAAACndb30hMlYEWRt2JqhjQeW0cXodEPZV8dch4gXUcAfPkA%2F%2F8SpvAjoMzhsCkAAP8yoq9VpJP%2F9QgAr69Pn7UAf78A%2FwBVVVVNstHgxC4AAKptWHGJliyPsNCPxGvMZvJdAAAAIHRSTlMA%2B%2F33%2FfxgoAwFpgIBD13%2FAf7%2FCAMWBAEDI10H%2F6wI%2FzQT3dEAAADqSURBVHjahdLZkoMgFATQvsIgoIDRxCXr%2F%2F9lWEwKt0w%2FSMmhAasEtqlr%2FMqzOgDTTFRiU5bGFxqgJLLNeXFQH19r8%2FRGhD7rhkMma%2FoK0chmvbBZmMVsRKWpUreRmNKUjc8WJ68w856f9cmc414ve0bcOdeGarTLwqjlsUl7RaJTGyzse4b9zuKer1nhHcgwfeWLp7wAnsVLh67YT0QUR6qA64Fdw5HFIUrgb53HIw6AZnn0TTMB3LQWQqyRxU%2FrMA9LFP6CcgBGOUp%2FoGBMSZFj%2FleFvfFRucQQFdFfYiPjgP%2BiBqWkXDXfF%2BcK0H2zKIEAAAAASUVORK5CYII%3D" />
   <img src="https://img.shields.io/badge/🎓_2nd_Year_Software_Engineering-1a1b27?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=TOXTech&style=flat-square&color=36BCF7&label=%E2%9B%B0%EF%B8%8F+" />
+  <img src="https://komarev.com/ghpvc/?username=TOXTech&style=flat-square&color=36BCF7&label=Profile+views" />
 </p>
 
 <p align="center">
@@ -23,19 +23,31 @@
 
 <!-- ===================== ABOUT ===================== -->
 
-## <img src="assets/intore.png" height="32" align="top" alt="Intore warrior" /> About Me
+## <img src="assets/intore.png" height="40" align="top" alt="Intore warrior" /> About Me
 
-I'm a **Software Engineering student** in Kigali, driven by the challenge of **bridging the gap between hardware and software**.Right now I'm sharpening my fundamentals, building every day, and turning what I learn into real, shipped projects.
+<table>
+  <tr>
+    <td width="62%" valign="top">
+
+I'm a **Software Engineering student** in Kigali, driven by the challenge of **bridging the gap between hardware and software**. Right now I'm in **full lock-in mode 🔒**: sharpening my fundamentals, building every day, and turning what I learn into real, shipped projects.
 
 ```javascript
 const sam = {
   role: "Full-Stack Developer",
   location: "Kigali, Rwanda 🇷🇼",
   education: "2nd Year Software Engineering",
+  status: "🔒 Locked in — Building Fundaments",
   learning: ["MongoDB", "Express", "React", "Node.js"],
-  offline: ["🏀 Basketball", "🛋️ Interior design ideas"],
+  offline: ["🏀 Basketball", "🛋️ Interior design ideas", "..."],
 };
 ```
+
+</td>
+    <td width="38%" align="center" valign="middle">
+      <img src="assets/intore.png" width="230" alt="Rwandan Intore warrior" />
+    </td>
+  </tr>
+</table>
 
 <!-- ===================== TECH STACK ===================== -->
 
@@ -56,9 +68,10 @@ const sam = {
 
 <!-- ===================== GOALS ===================== -->
 
-## <img src="assets/target.png" height="32" align="top" alt="Target" /> 2027 Goals
+## <img src="assets/target.png" height="40" align="top" alt="Target" /> 2027 Goals
 
-- [ ] 🌐 Deploy **5 production-ready** full-stack applications
+- [ ] 💼 Build and deploy my **personal portfolio**
+- [ ] 🚀 Deploy **5 production-ready** full-stack applications
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
@@ -66,5 +79,5 @@ const sam = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" />
 </p>
