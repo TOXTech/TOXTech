@@ -22,11 +22,15 @@
 </p>
 
 <!-- ===================== ABOUT ===================== -->
-
-## <img src="assets/intore.png" height="40" align="top" alt="Intore warrior" /> About Me
+<p align="right">
+  <img src="assets/about-me.png" width="180" alt="About Me" />
+</p>
 
 <table>
   <tr>
+    <td width="38%" align="center" valign="middle">
+      <img src="assets/intore.png" width="230" alt="Rwandan Intore warrior" />
+    </td>
     <td width="62%" valign="top">
 
 I'm a **Software Engineering student** in Kigali, driven by the challenge of **bridging the gap between hardware and software**. Right now I'm in **full lock-in mode 🔒**: sharpening my fundamentals, building every day, and turning what I learn into real, shipped projects.
@@ -36,16 +40,13 @@ const sam = {
   role: "Full-Stack Developer",
   location: "Kigali, Rwanda 🇷🇼",
   education: "2nd Year Software Engineering",
-  status: "🔒 Locked in — Building Fundaments",
+  status: "🔒 Locked in — building every day",
   learning: ["MongoDB", "Express", "React", "Node.js"],
-  offline: ["🏀 Basketball", "🛋️ Interior design ideas", "..."],
+  offline: ["🏀 Basketball", "🛋️ Interior design ideas"],
 };
 ```
 
 </td>
-    <td width="38%" align="center" valign="middle">
-      <img src="assets/intore.png" width="230" alt="Rwandan Intore warrior" />
-    </td>
   </tr>
 </table>
 
