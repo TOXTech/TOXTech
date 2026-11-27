@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Kigali,_Rwanda-1a1b27?style=flat-square&logo=data%3Aimage%2Fpng%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y%2BmAAAAYFBMVEUAAAACndb30hMlYEWRt2JqhjQeW0cXodEPZV8dch4gXUcAfPkA%2F%2F8SpvAjoMzhsCkAAP8yoq9VpJP%2F9QgAr69Pn7UAf78A%2FwBVVVVNstHgxC4AAKptWHGJliyPsNCPxGvMZvJdAAAAIHRSTlMA%2B%2F33%2FfxgoAwFpgIBD13%2FAf7%2FCAMWBAEDI10H%2F6wI%2FzQT3dEAAADqSURBVHjahdLZkoMgFATQvsIgoIDRxCXr%2F%2F9lWEwKt0w%2FSMmhAasEtqlr%2FMqzOgDTTFRiU5bGFxqgJLLNeXFQH19r8%2FRGhD7rhkMma%2FoK0chmvbBZmMVsRKWpUreRmNKUjc8WJ68w856f9cmc414ve0bcOdeGarTLwqjlsUl7RaJTGyzse4b9zuKer1nhHcgwfeWLp7wAnsVLh67YT0QUR6qA64Fdw5HFIUrgb53HIw6AZnn0TTMB3LQWQqyRxU%2FrMA9LFP6CcgBGOUp%2FoGBMSZFj%2FleFvfFRucQQFdFfYiPjgP%2BiBqWkXDXfF%2BcK0H2zKIEAAAAASUVORK5CYII%3D" />
   <img src="https://img.shields.io/badge/🎓_2nd_Year_Software_Engineering-1a1b27?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=TOXTech&style=flat-square&color=36BCF7&label=Profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=TOXTech&style=flat-square&color=36BCF7&label=%C2%A0%C2%A0%F0%9F%92%B8%C2%A0%C2%A0" />
 </p>
 
 <p align="center">
