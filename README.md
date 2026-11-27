@@ -23,7 +23,7 @@
 
 <!-- ===================== ABOUT ===================== -->
 <p align="right">
-  <img src="assets/about-me.png" width="180" alt="About Me" />
+  <img src="assets/about-me.png" width="280" alt="About Me" />
 </p>
 
 <table>
