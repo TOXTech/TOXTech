@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sam%20Blessing%20IRUMVA&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20IoT%20Enthusiast&descSize=16&descAlignY=58" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sam%20Blessing%20IRUMVA&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%&descSize=16&descAlignY=58" />
 </p>
 
 <p align="center">
@@ -67,26 +67,12 @@ const sam = {
   </tr>
   <tr>
     <td align="center"><img src="https://skillicons.dev/icons?i=js,react,nodejs,express,html,css&perline=3" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=c,cpp,mysql,mongodb&perline=2" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=c,cpp,java,mysql,mongodb&perline=3" /></td>
     <td align="center"><img src="https://skillicons.dev/icons?i=arduino,git,github,vscode,linux&perline=3" /></td>
   </tr>
 </table>
 
-<!-- ===================== STATS ===================== -->
-## 📊 GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=TOXTech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TOXTech&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=TOXTech&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TOXTech&theme=tokyo-night&hide_border=true&area=true" />
-</p>
 
 <!-- ===================== GOALS ===================== -->
 ## 🎯 2026 Goals
