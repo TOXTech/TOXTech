@@ -42,7 +42,7 @@ const sam = {
   education: "2nd Year Software Engineering",
   status: "🔒 Locked in — building every day",
   learning: ["MongoDB", "Express", "React", "Node.js"],
-  offline: ["🏀 Basketball", "🛋️ Interior design ideas"],
+  offline: ["🏀 Basketball", "🛋️ Interior design","..."],
 };
 ```
 
